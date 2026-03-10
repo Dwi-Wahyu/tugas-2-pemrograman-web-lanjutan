@@ -18,7 +18,7 @@ class ItemModel(Base):
     name = Column(String, index=True)
     description = Column(String)
 
-# Buat tabel di database
+# Membuat tabel di database
 Base.metadata.create_all(bind=engine)
 
 # --- SCHEMA VALIDASI (Pydantic) ---
